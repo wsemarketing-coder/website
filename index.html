@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barys Dynamics · IDEX 2027</title>
+<meta name="description" content="Barys Dynamics, Republic of Kazakhstan — WSE, KPE and ASPAN products on display at IDEX 2027, stand 08-B31.">
+<link rel="icon" href="img/barys-logo-blue.png">
+<style>
+/* VOICE: confident Kazakh defence manufacturer — precise, calm, facts only.
+   IDEA: the WSE brand book brought to the phone: corporate blue, circuit-line pattern, wide technical caps.
+   PICTURE: real product photography and studio shots on light WSE backdrops.
+   COLOUR and TYPE: WSE Blue #3555AD (Pantone 2728C) dominant, deep navy support, white; Michroma (Bank Gothic feel) for names and headings, Jost (Geometria feel) for text.
+   LAYOUT: photo hero with stand card, sticky product rail, numbered product families, product = gallery + key figures + spec table, navy contact band. */
+@font-face{font-family:Jost;font-weight:300;font-display:swap;src:url(fonts/jost-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:700;font-display:swap;src:url(fonts/jost-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Michroma;font-weight:400;font-display:swap;src:url(fonts/michroma-latin-400-normal.woff2) format("woff2")}
+:root{color-scheme:light;
+--blue:#3555ad;--blue2:#2a4594;--navy:#0b1d4f;--deep:#07133a;--ink:#0d1b3e;--mute:#56627e;--line:#d5dded;--bg:#eef2f8;--alt:#e7edf6;--zebra:#f4f7fc;--cyan:#4fc3f7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Jost,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+b,strong{font-weight:500}
+h1,h2,h3,.cap{font-family:Michroma,"Bank Gothic",Eurostile,Jost,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1.15;margin:0;text-wrap:balance}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(5vw,16px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+img{display:block;max-width:100%}
+.deg{font-family:Jost,sans-serif;font-weight:400}
+
+/* ---------- hero ---------- */
+.hero{position:relative;color:#fff;background:var(--deep);overflow:hidden;isolation:isolate}
+.hero .ph{position:absolute;inset:0;z-index:-2;background:url(img/hero.jpg) 62% 50%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,19,58,.94) 0%,rgba(11,29,79,.82) 38%,rgba(11,29,79,.25) 70%,rgba(11,29,79,.1) 100%),linear-gradient(0deg,rgba(7,19,58,.85) 0%,rgba(7,19,58,0) 40%)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:22px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:44px;width:auto}
+.brand span{font-size:13px;line-height:1.25;color:#cdd8f5;border-left:1px solid rgba(255,255,255,.3);padding-left:14px;letter-spacing:.04em;text-transform:uppercase}
+.kz{display:flex;align-items:center;gap:10px;font-size:14px;color:#cdd8f5}
+.flag{width:34px;height:17px;border-radius:2px;background:#00afca;display:inline-grid;place-items:center}
+.flag i{width:8px;height:8px;border-radius:50%;background:#fec50c;box-shadow:0 0 0 2px rgba(254,197,12,.35)}
+.hGrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(56px,10vw,150px) 0 clamp(36px,5vw,64px)}
+.ev{display:inline-flex;align-items:center;gap:10px;font:400 13px/1 Michroma,sans-serif;letter-spacing:.12em;color:var(--cyan);margin:0 0 18px}
+.ev::before{content:"";width:36px;height:2px;background:var(--cyan)}
+.hero h1{font-size:clamp(26px,3.5vw,44px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#dbe3f8;max-width:32em;margin:20px 0 0}
+.stand{background:rgba(7,19,58,.62);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:20px 22px;display:grid;gap:12px;backdrop-filter:blur(6px)}
+.stand .row2{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:11px}
+.stand small{color:#a9bbec;font-size:14px}.stand strong{white-space:nowrap;text-align:right}
+.stand .big{font:400 30px/1 Michroma,sans-serif;letter-spacing:.04em}
+.stand a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:#fff;color:var(--navy);font-weight:500;text-decoration:none}
+.facts{position:relative;background:var(--deep);color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.12)}
+.facts::after{content:"";position:absolute;inset:0;background:url(img/pattern-light.png) right center/auto 160% no-repeat;opacity:.9;pointer-events:none}
+.facts .wrap{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px);padding-top:clamp(18px,2.5vw,28px);padding-bottom:clamp(18px,2.5vw,28px)}
+.facts .coLogo{min-height:118px;text-decoration:none;transition:transform .2s;border-radius:12px}
+.facts .coLogo:hover{transform:translateY(-2px)}
+.facts .coLogo img{height:calc(62px * var(--lh,1))}
+.facts .coLogo .wm{font-size:26px}
+.facts b{display:block;font:400 clamp(20px,2.4vw,28px)/1.1 Michroma,sans-serif}
+.facts span{font-size:14px;color:#dbe3f8}
+
+/* ---------- rail ---------- */
+.rail{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:11px max(5vw,16px);max-width:1280px;margin:0 auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);font:500 14px Jost,sans-serif;letter-spacing:.03em;text-decoration:none;white-space:nowrap;background:#fff}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* ---------- groups & products ---------- */
+.gHead{position:relative;padding:clamp(48px,7vw,88px) 0 8px;display:flex;align-items:flex-end;gap:18px;border-top:1px solid var(--line)}
+#products .gHead:first-child{border:0}
+.gHead .n{flex:none;font:400 clamp(34px,5vw,60px)/1 Michroma,sans-serif;color:transparent;-webkit-text-stroke:1.5px var(--blue);opacity:.55}
+.gHead h2{font-size:clamp(20px,2.8vw,32px);color:var(--navy);padding-bottom:6px}
+.prod{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(22px,4vw,60px);align-items:start;padding:clamp(26px,4vw,48px) 0;scroll-margin-top:72px}
+.prod+.prod{border-top:1px dashed var(--line)}
+.gal{position:sticky;top:84px}
+.shot{position:relative;border-radius:16px;overflow:hidden;background:var(--alt);aspect-ratio:4/3;box-shadow:0 24px 48px -28px rgba(11,29,79,.45);transition:box-shadow .4s}
+.prod.hit .shot{box-shadow:0 0 0 3px var(--cyan),0 24px 48px -28px rgba(11,29,79,.45)}
+.shot img,.shot video{width:100%;height:100%;object-fit:cover;display:block}
+.shot video{pointer-events:none;background:#fff}
+.shot video::-webkit-media-controls{display:none!important}
+.shot .tag{position:absolute;left:14px;top:14px;font:500 12px/1 Jost,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;border-radius:999px;background:rgba(7,19,58,.72);color:#fff;backdrop-filter:blur(4px)}
+.thumbs{display:flex;gap:10px;margin-top:10px}
+.thumbs button{flex:0 0 auto;width:92px;aspect-ratio:4/3;border-radius:10px;overflow:hidden;padding:0;border:2px solid transparent;background:var(--alt);cursor:pointer;opacity:.7}
+.thumbs button[aria-pressed=true]{border-color:var(--blue);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info .kind{display:flex;align-items:center;gap:10px;color:var(--blue);font:500 13px/1.3 Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.info .kind::before{content:"";width:22px;height:2px;background:var(--blue)}
+.info h3{font-size:clamp(26px,3.3vw,40px);color:var(--navy);margin:10px 0 14px}
+.info p{margin:0 0 18px;max-width:36em}
+.kfs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.kf{position:relative;overflow:hidden;border-radius:14px;padding:14px 14px 12px 16px;background:linear-gradient(140deg,#ffffff 0%,#f3f6fc 55%,#e4ebf8 100%);border:1px solid #d3dcee;box-shadow:0 10px 22px -16px rgba(11,29,79,.45),inset 0 1px 0 #fff}
+.kf::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--cyan),var(--blue))}
+.kf::after{content:"";position:absolute;right:-18px;top:-18px;width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(53,85,173,.12);box-shadow:0 0 0 10px rgba(53,85,173,.04)}
+.kf b{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:5px;font:400 clamp(17px,1.8vw,22px)/1.15 Michroma,sans-serif;color:var(--navy);letter-spacing:.01em;overflow-wrap:anywhere}
+.kf b .u{font:600 .6em/1 Jost,sans-serif;letter-spacing:.02em;color:var(--blue)}
+.kf b.txt{font-size:clamp(14px,1.45vw,18px)}
+.kf>span{display:block;text-transform:uppercase;letter-spacing:.08em;font-weight:500;font-size:11px;line-height:1.3;color:var(--mute);margin-top:6px}
+.spec{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.spec caption{text-align:left;font:400 12px/1 Michroma,sans-serif;letter-spacing:.12em;color:var(--mute);padding:0 0 10px}
+.spec td{padding:9px 10px;vertical-align:top;border-bottom:1px solid var(--line)}
+.spec tr:first-child td{border-top:2px solid var(--blue)}
+.spec tr:nth-child(odd) td{background:var(--zebra)}
+.spec td:first-child{color:var(--mute);width:46%}
+.spec td:last-child{font-weight:500}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;color:var(--blue);font-weight:500;text-decoration:none}
+.more::after{content:"→";margin-left:8px;transition:transform .2s}
+.more:hover::after{transform:translateX(4px)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* ---------- product page ---------- */
+#page{display:none;padding:clamp(22px,4vw,44px) 0 clamp(36px,5vw,64px)}
+body.pv #home{display:none}body.pv #page{display:block}
+.pTop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);color:var(--blue);font:500 16px Jost,sans-serif;text-decoration:none;background:#fff}
+#page .prod{padding-top:0;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.pNav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+
+/* ---------- contact ---------- */
+.contact{position:relative;background:var(--navy);color:#fff;padding:clamp(44px,6vw,80px) 0;overflow:hidden}
+.contact::after{content:"";position:absolute;inset:0;background:url(img/pattern-light.png) left bottom/auto 120% no-repeat;opacity:.7;pointer-events:none}
+.cGrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px)}
+.contact h2{font-size:clamp(22px,3vw,34px);margin-bottom:14px}
+.contact p{color:#c9d6f5;margin:0 0 10px}
+.slogan{font:400 14px/1.4 Michroma,sans-serif;letter-spacing:.06em;color:var(--cyan);text-transform:uppercase;margin-top:22px!important}
+.rows{display:grid;gap:10px;align-content:start}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 12px 10px 16px}
+.row small{display:block;color:#a9bbec;font-size:13px}
+.row a{text-decoration:none;font-weight:500;font-size:18px;overflow-wrap:anywhere}
+.copy{flex:none;min-height:44px;min-width:78px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:500 14px Jost,sans-serif;cursor:pointer}
+footer{background:var(--deep);color:#8ea4d8;font-size:14px;padding:18px 0}
+footer .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+footer .wrap>img{justify-self:start}
+footer .fc{text-align:center}
+footer .fc .br{display:none}
+footer .fr{justify-self:end;text-align:right;opacity:.85}
+@media(max-width:700px){footer .wrap{grid-template-columns:auto 1fr;row-gap:10px}footer .fc{text-align:right;font-size:13px}footer .fc .sep{display:none}footer .fc .br{display:inline}footer .fr{grid-column:1/-1;justify-self:center;font-size:12px}}
+footer img{height:24px;width:auto}
+
+
+
+.brand img.bd{height:96px;width:auto}
+/* ---------- companies ---------- */
+.co{scroll-margin-top:60px}
+.coHead{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.coHead::after{content:"";position:absolute;inset:0;background:url(img/pattern-light.png) right center/auto 150% no-repeat;opacity:.75;pointer-events:none}
+.coHead .wrap{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;padding-top:clamp(30px,4vw,48px);padding-bottom:clamp(30px,4vw,48px)}
+.coLogo{min-width:200px;min-height:104px;display:grid;place-items:center}
+.coLogo img{height:calc(70px * var(--lh,1));width:auto;max-width:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.coLogo .wm{font:400 30px/1 Michroma,sans-serif;color:var(--navy);letter-spacing:.04em;text-align:center}
+.coLogo .wm small{display:block;font:500 11px/1.3 Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.coHead .tag2{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin:0 0 10px}
+.coHead .tag2::before{content:"";width:26px;height:2px;background:var(--cyan)}
+.coHead h2{font-size:clamp(22px,3vw,34px)}
+.coHead p{margin:10px 0 0;color:#cdd8f5;max-width:46em}
+.coHead .cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.coHead .cats a{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3);text-decoration:none;color:#fff}
+.co .wrap>.gHead:first-child{border:0}
+.info .by{font-size:13px;color:var(--mute);margin:-6px 0 14px}
+.chip.co-chip{background:var(--navy);border-color:var(--navy);color:#fff;font-family:Michroma,sans-serif;font-weight:400;font-size:12px;letter-spacing:.06em}
+@media(max-width:700px){.coHead .wrap{grid-template-columns:minmax(0,1fr)}.coLogo{justify-self:start;min-width:0}}
+@media(max-width:600px){.brand img.bd{height:60px}}
+
+/* soft tinted ground with brand pattern on ~20% of the area */
+.co,#page{background:url(img/pattern-tile.png) top center/min(1600px,180vw) auto repeat-y,linear-gradient(180deg,#f3f6fb 0%,#e9eff8 55%,#eef2f8 100%)}
+.szso{background:url(img/pattern-tile.png) 50% 600px/min(1600px,180vw) auto repeat-y,linear-gradient(180deg,#e8eef8 0%,#f1f4fa 100%)!important}
+.spec{background:#fff;border-radius:0 0 10px 10px}
+.rail{background:rgba(243,246,251,.94)}
+.chip{background:#fff}
+/* ---------- strategic site protection ---------- */
+.szso{position:relative;background:linear-gradient(180deg,#f1f4fa 0%,#fff 100%);border-top:1px solid var(--line);padding-bottom:clamp(40px,6vw,80px);scroll-margin-top:60px}
+.szso .gHead{border:0}
+.szso .intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:start;margin:18px 0 8px}
+.szso .intro p{margin:0 0 14px;font-size:18px;max-width:36em}
+.sites{display:flex;flex-wrap:wrap;gap:8px}
+.sites span{font-size:14px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy)}
+.sub{font:400 13px/1 Michroma,sans-serif;letter-spacing:.12em;color:var(--blue);text-transform:uppercase;margin:clamp(36px,5vw,60px) 0 16px}
+.arch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.col{border-radius:16px;padding:18px;background:#fff;border:1px solid var(--line)}
+.col h4{margin:0 0 12px;font:400 14px/1.2 Michroma,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.col li{display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.3}
+.col li img{width:46px;height:36px;object-fit:cover;border-radius:6px;flex:none;background:var(--alt)}
+.col.core{background:var(--navy);color:#fff;border:0;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.col.core::after{content:"";position:absolute;inset:0;background:url(img/pattern-light.png) center/auto 140% no-repeat;opacity:.6}
+.col.core>*{position:relative;z-index:1}
+.col.core h4{color:#fff}
+.col.core p{margin:0 0 8px;color:#cdd8f5;font-size:15px}
+.ring{width:110px;height:110px;margin:6px auto 14px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(79,195,247,.12),0 0 0 22px rgba(79,195,247,.06)}
+.ring b{font:400 13px/1.2 Michroma,sans-serif;letter-spacing:.06em}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font-size:14px;color:var(--mute)}
+.flow i{font-style:normal;color:var(--blue);font-weight:500}
+.film{margin:clamp(28px,4vw,48px) 0 0;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 24px 48px -28px rgba(11,29,79,.55);aspect-ratio:16/9}
+.film{position:relative}
+.film video{display:block;width:100%;height:100%;object-fit:cover}
+.snd{position:absolute;right:14px;top:14px;min-height:40px;padding:0 16px 0 38px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(7,19,58,.72) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27%3E%3Cpath d=%27M4 9v6h4l5 4V5L8 9H4z%27/%3E%3Cpath d=%27M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11%27/%3E%3C/svg%3E") 13px center/18px no-repeat;color:#fff;font:500 14px Jost,sans-serif;cursor:pointer;backdrop-filter:blur(4px)}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lvl{border-radius:16px;background:#fff;border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.lvl::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--c)}
+.lvl .no{font:400 12px/1 Michroma,sans-serif;letter-spacing:.12em;color:var(--c)}
+.lvl h4{margin:0;font:400 20px/1.15 Michroma,sans-serif;text-transform:uppercase;color:var(--navy)}
+.lvl .goal{font-weight:500;color:var(--navy);margin:0}
+.lvl p{margin:0;font-size:15px}
+.lvl .eq{display:flex;flex-wrap:wrap;gap:6px}
+.lvl .eq span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--alt);color:var(--navy)}
+.lvl .eq span.opt{background:#fff;border:1px dashed var(--line);color:var(--mute)}
+.lvl .eq span.plus{background:var(--c);color:#fff}
+.lvl ul{margin:0;padding-left:18px;font-size:15px;color:var(--mute)}
+.els{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.el{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.el img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.el div{padding:14px 16px 16px}
+.el h5{margin:0 0 6px;font:400 14px/1.25 Michroma,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--navy)}
+.el p{margin:0;font-size:14.5px;line-height:1.5}
+.el small{display:block;margin-top:8px;color:var(--blue);font-weight:500;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:st}
+.step{counter-increment:st;background:var(--navy);color:#fff;border-radius:14px;padding:18px}
+.step::before{content:counter(st,decimal-leading-zero);display:block;font:400 26px/1 Michroma,sans-serif;color:var(--cyan);margin-bottom:10px}
+.step b{display:block;margin-bottom:4px}
+.step span{font-size:14.5px;color:#cdd8f5}
+.szso .fine{margin:14px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:1000px){.els{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.szso .intro,.arch,.levels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.els{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){
+ .hGrid,.cGrid,.prod,#page .prod{grid-template-columns:minmax(0,1fr)}
+ .gal{position:relative;top:0}
+ .facts .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.facts .coLogo{min-width:0;min-height:72px;padding:6px 4px}.facts .coLogo img{height:calc(36px * var(--lh,1))}.facts .coLogo .wm{font-size:18px}.facts .coLogo .wm small{font-size:8px;letter-spacing:.04em}
+ .hero .ph{background-position:70% 40%}
+ .hero::before{background:linear-gradient(0deg,rgba(7,19,58,.96) 0%,rgba(7,19,58,.8) 55%,rgba(7,19,58,.35) 100%)}
+}
+@media(max-width:600px){
+ .brand span{display:none}.brand img{height:36px}
+ .kfs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.kf{padding:10px 8px 9px 11px}.kf>span{font-size:10px;letter-spacing:.05em}
+ .spec td:first-child{width:48%}
+ .thumbs button{width:76px}
+}
+@media(max-width:600px){.shot .tag{left:8px;top:8px;font-size:10px;padding:5px 8px;letter-spacing:.06em}}
+@media(max-width:420px){.gHead{gap:12px}.gHead .n{font-size:30px}.gHead h2{font-size:17px}.coHead h2{font-size:20px}.info h3{font-size:24px}.hero h1{font-size:24px}h1,h2,h3{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="ph" role="img" aria-label="SUNQAR remote weapon station on an armoured vehicle in the winter steppe"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#" aria-label="Barys Dynamics"><img src="img/barys-logo-white.png" alt="Barys Dynamics" width="96" height="82" class="bd"><span>Defence holding<br>Republic of Kazakhstan</span></a>
+      <div class="kz"><span class="flag" aria-hidden="true"><i></i></span>Kazakhstan</div>
+    </div>
+    <div class="hGrid">
+      <div>
+        <p class="ev">IDEX 2027 · ABU DHABI</p>
+        <h1>Defence systems from Kazakhstan</h1>
+        <p class="lead">Barys Dynamics brings to one stand armoured vehicles by Kazakhstan Paramount Engineering, weapon stations, sensors, unmanned and counter-UAS systems by WSE and ammunition of the ASPAN project — with key specifications to keep after the show.</p>
+      </div>
+      <div class="stand">
+        <div class="row2"><small>Dates</small><strong>25–29 January 2027</strong></div>
+        <div class="row2"><small>Venue</small><strong>ADNEC, Hall 8</strong></div>
+        <div class="row2" style="border:0;padding:0;align-items:center"><small>Stand</small><span class="big">08-B31</span></div>
+        <a href="#products">View products</a>
+      </div>
+    </div>
+  </div>
+</header>
+<section class="facts" aria-label="Companies on the stand"><div class="wrap" id="coStrip"></div></section>
+
+<div id="home">
+  <nav class="rail" aria-label="Products"><div class="chips" id="chips"></div></nav>
+  <main id="products"></main>
+  <section class="szso" id="site-protection" aria-labelledby="szso-h">
+    <div class="wrap">
+      <div class="gHead"><span class="n" aria-hidden="true">04</span><h2 id="szso-h">Strategic site protection system</h2></div>
+      <div class="intro">
+        <div>
+          <p class="kindline" style="color:var(--blue);font:500 13px/1.3 Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px">Counter-UAS defence for critical infrastructure</p>
+          <p>Drones have become a new class of threat to strategic sites. The WSE system unites detection, identification and authorised counter-UAS measures into one complex with a single command post — all elements working together in real time.</p>
+          <p>Every site is unique, so protection starts with a survey. One architecture then scales to the specific site and its level of threat.</p>
+        </div>
+        <div>
+          <div class="sites" aria-label="Typical sites"><span>Airports</span><span>Nuclear power plants</span><span>Thermal power plants</span><span>Hydropower plants</span><span>Oil &amp; gas fields</span><span>Refineries</span><span>Government buildings</span><span>Data centres</span><span>Railway hubs</span><span>Sea ports</span><span>Water treatment</span><span>Military depots</span></div>
+        </div>
+      </div>
+
+      <div class="film"><video id="filmV" src="img/barys-site-protection.mp4" poster="img/barys-site-protection.jpg" controls muted playsinline preload="metadata" controlslist="nodownload" aria-label="Strategic site protection system — film"></video><button type="button" class="snd" id="filmSnd" hidden>Sound on</button></div>
+
+      <p class="sub">Three levels of protection</p>
+      <div class="levels">
+        <article class="lvl" style="--c:#c8323a"><span class="no">LEVEL 1</span><h4>Basic</h4><p class="goal">Key-zone protection</p>
+          <p>Local protection of a site with electronic countermeasures. Counters typical threats, including radio-controlled drones.</p>
+          <div class="eq"><span>EW station</span><span>Command post</span><span class="opt">Option: EM gun</span><span class="opt">Option: kinetic gun</span><span class="opt">Option: drone detectors</span></div>
+          <ul><li>Simple deployment</li><li>Local protection</li><li>Can be mobile</li></ul></article>
+        <article class="lvl" style="--c:#2e9a4a"><span class="no">LEVEL 2</span><h4>Extended</h4><p class="goal">Early detection and suppression</p>
+          <p>Multi-channel detection, identification and electronic countermeasures. Covers a wider range of threats and a larger control zone.</p>
+          <div class="eq"><span class="plus">+ Radar</span><span class="plus">+ EO station</span><span class="plus">+ Interceptor drone</span></div>
+          <ul><li>Early detection</li><li>Automatic tracking</li><li>Visual identification</li></ul></article>
+        <article class="lvl" style="--c:var(--blue)"><span class="no">LEVEL 3</span><h4>Comprehensive</h4><p class="goal">Maximum protection</p>
+          <p>The full set of detection means and authorised physical countermeasures, against complex and combined threats. Configured individually for the site.</p>
+          <div class="eq"><span class="plus">+ Laser cannon</span><span class="plus">+ EM cannon</span><span class="plus">+ Weapon station</span><span class="plus">+ Acoustic sensors</span></div>
+          <ul><li>Multi-channel protection</li><li>Unified control of all assets</li><li>Maximum configuration</li></ul></article>
+      </div>
+
+      <p class="sub">Key elements</p>
+      <div class="els">
+        <div class="el"><img src="img/ads-radar.jpg" alt="Radar station" loading="lazy"><div><h5>Radar stations</h5><p>Detect UAVs at low altitude and in difficult conditions: all-round coverage, high accuracy, automatic tracking — including fibre-optic-controlled drones.</p><small>W 150 × H 170 cm</small></div></div>
+        <div class="el"><img src="img/ads-eo.jpg" alt="Electro-optical station" loading="lazy"><div><h5>Electro-optical stations</h5><p>Visual detection and identification day and night, with high detail and automatic pointing.</p><small>W 60 × H 70 cm</small></div></div>
+        <div class="el"><img src="img/ads-ew.jpg" alt="Electronic warfare station" loading="lazy"><div><h5>Electronic warfare</h5><p>Detects UAVs by their emissions and suppresses control, navigation and data links. Effective against most UAVs.</p><small>Case W 55 × H 70 cm</small></div></div>
+        <div class="el"><img src="img/ads-acoustic.jpg" alt="Acoustic sensor" loading="lazy"><div><h5>Acoustic sensors</h5><p>Detect UAVs by the sound of motors and propellers, adding reliability against low-observable targets.</p></div></div>
+        <div class="el"><img src="img/ads-detectors.jpg" alt="Drone detectors" loading="lazy"><div><h5>Drone detectors</h5><p>Detect drones by their control and telemetry signals for early warning, complementing radar, EW and EO.</p></div></div>
+        <div class="el"><img src="img/ads-guns.jpg" alt="Counter-drone guns" loading="lazy"><div><h5>Counter-drone guns</h5><p>Directional electronic attack on UAV control and navigation. Can also serve as a launcher for an interceptor drone.</p></div></div>
+        <div class="el"><img src="img/ads-laser.jpg" alt="Laser cannon" loading="lazy"><div><h5>Physical defeat</h5><p>Laser weapons, weapon stations, EM cannons, smart-ammunition guns and interceptor drones — used by the operator within established procedures and authorised scenarios.</p><small>Laser cannon W 100 × H 30 cm</small></div></div>
+        <div class="el"><img src="img/ads-c2.jpg" alt="Command post" loading="lazy"><div><h5>Command post</h5><p>One platform for monitoring, analysis and decision-making, with an intuitive interface and integration with existing infrastructure.</p></div></div>
+      </div>
+
+      <p class="sub">How a project runs</p>
+      <div class="steps">
+        <div class="step"><b>Site survey</b><span>Carried out jointly with the authorised body</span></div>
+        <div class="step"><b>Protection level</b><span>Matched to the site and its threats</span></div>
+        <div class="step"><b>Equipment sizing</b><span>Number and composition of assets</span></div>
+        <div class="step"><b>System design</b><span>Deployment and integration</span></div>
+      </div>
+      <p class="fine">The number and composition of equipment are defined after the site survey. Ask our team at stand 08-B31.</p>
+    </div>
+  </section>
+</div>
+<main id="page"><div class="wrap" id="pageBody"></div></main>
+
+<section class="contact" id="contact">
+  <div class="wrap cGrid">
+    <div>
+      <h2>Talk to us</h2>
+      <p>Visit Barys Dynamics at stand 08-B31, Hall 8, ADNEC — or get in touch after the show.</p>
+      <p>Republic of Kazakhstan, Astana,<br>A355 street, building 2/3</p>
+      <p class="slogan">Technologies for a secure future</p>
+    </div>
+    <div class="rows">
+      <div class="row"><div><small>Phone</small><a href="tel:+77771101021">+7 777 110 10 21</a></div><button class="copy" data-v="+7 777 110 10 21">Copy</button></div>
+      <div class="row"><div><small>Email</small><a href="mailto:info@wse.com.kz">info@wse.com.kz</a></div><button class="copy" data-v="info@wse.com.kz">Copy</button></div>
+      <div class="row"><div><small>Website</small><a href="https://www.wse.com.kz">www.wse.com.kz</a></div><button class="copy" data-v="https://www.wse.com.kz">Copy</button></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><img src="img/barys-logo-white.png" alt="Barys Dynamics" width="47" height="40" style="height:40px"><span class="fc">© Barys Dynamics · WSE · KPE<span class="sep"> · </span><br class="br">IDEX 2027 · Stand 08-B31</span><span class="fr">Designed by @yerzhan2806</span></div></footer>
+
+<script>
+{
+const G=[["ws","Weapon stations"],["sens","Sensors & communications"],["uav","Unmanned aircraft systems"],["veh","Armoured vehicles"],["ammo","Ammunition"]];
+const C=[
+ {id:"kpe",short:"KPE",name:"Kazakhstan Paramount Engineering",tag:"Barys Dynamics group",logo:"img/kpe-logo-white.png",lh:1.3,cats:["veh"],
+  d:"Kazakhstan's largest manufacturer of armoured wheeled vehicles, producing in Astana since 2015. A joint venture of Paramount Group and Kazakhstan Engineering."},
+ {id:"wse",short:"WSE",name:"WSE — Weapon Systems Engineering",tag:"Barys Dynamics group",logo:"img/wse-logo.svg",lh:1,cats:["ws","sens","uav"],szso:1,
+  d:"Kazakh developer and manufacturer of remote weapon stations, electro-optical systems, radars, crew communications, unmanned aircraft and counter-UAS protection for strategic sites."},
+ {id:"aspan",short:"ASPAN",name:"ASPAN ammunition project",tag:"Ammunition · Great Sky",logo:"img/aspan-logo.png",lh:1.9,cats:["ammo"],
+  d:"National programme of four plants for artillery and mortar ammunition, operated by Great Sky: NATO-standard 155 mm and 60 mm rounds alongside 82, 120, 122 and 152 mm calibres. The first plant, ASPAN-1, is due to start production in 2027."}
+];
+const coOf=g=>C.find(c=>c.cats.includes(g));
+/* img: [file, caption]; kf: key figures [value, label]; s: spec rows */
+const P=[
+{id:"sunqar",g:"ws",n:"SUNQAR",k:"Remote controlled weapon station",
+ img:[["sunqar-360","360°"]],vid:"sunqar-360",ar:"247/232",
+ d:"Stabilised remote controlled weapon station for armoured vehicles, armed with a 12.7 mm NSVT and a 7.62 mm PKT machine gun and operated from inside the vehicle. Its WSE KYRAN-100 sight was adopted by the Armed Forces of the Republic of Kazakhstan as part of SUNQAR.",
+ kf:[["12.7 + 7.62", "mm armament"], ["360°", "azimuth"], ["−40…+50", "°C operation"]],
+ s:[["Armament", "12.7 mm NSVT HMG + 7.62 mm PKT MG"], ["Stabilisation", "Two-plane, electric elevation and traverse drives"], ["Laying angles", "Elevation −10° to +60°, azimuth 360°"], ["Ammunition load", "12.7 mm — 1,000 rds; 7.62 mm — 2,000 rds"], ["Sighting system", "KYRAN-100: day camera, thermal imager, LRF 50–8,000 m"], ["Operating temperature", "−40 to +50 °C"]]},
+{id:"sunqar-l",g:"ws",n:"SUNQAR-L",k:"Counter-UAS remote weapon station",
+ img:[["sunqar-l","360°"]],vid:"sunqar-l-360",
+ d:"Counter-drone weapon station with twin 7.62 mm PKT machine guns, two-plane stabilisation, the KYRAN-100 optoelectronic sight and radar integration capability. Fits light vehicles such as pickups.",
+ kf:[["2 × 7.62", "mm PKT"], ["4000", "rounds ready"], ["Radar", "integration"]],
+ s:[["Armament", "2 × 7.62 mm PKT MG (coaxial)"], ["Stabilisation", "Two-plane"], ["Laying angles", "Elevation −10° to +60°, azimuth 360°"], ["Ammunition load", "4,000 rds (4 + 4 boxes of 500)"], ["Sighting system", "KYRAN-100, automatic target lock-on and tracking, radar integration"], ["Operating temperature", "−40 to +50 °C"]]},
+{id:"tolqyn-t",g:"sens",n:"TOLQYN-T",k:"Low-altitude surveillance radar",
+ img:[["tolqyn-t","360°"]],vid:"tolqyn-t-360",
+ d:"X-band phased-array radar on a rotating platform. Detects and tracks air and ground targets — including mini and micro UAVs — day and night, in clutter and under electronic countermeasures, and classifies them as aircraft, helicopter or UAV.",
+ kf:[["40 km", "max range"], ["360°", "coverage"], ["10 min", "deployment"]],
+ s:[["Frequency band", "X-band"], ["Maximum range", "Up to 40 km"], ["Coverage", "360° in azimuth, −2° to +25° in elevation"], ["Micro / mini UAV detection", "Up to 5 / 7 km"], ["Data update rate", "4 / 2 s"], ["Deployment / stowing time", "10 min"]]},
+{id:"kyran-100",g:"sens",n:"KYRAN-100",k:"Electro-optical system",
+ img:[["kyran-100","360°"]],vid:"kyran-100-360",
+ d:"Stabilised electro-optical system with day and thermal channels and a laser rangefinder, developed and built by WSE. Adopted by the Armed Forces of the Republic of Kazakhstan as part of the SUNQAR weapon station.",
+ kf:[["9 km", "day detection (human)"], ["8 km", "laser range"], ["30×", "optical zoom"]],
+ s:[["Weight", "Less than 7 kg"], ["Day camera", "STARVIS 2 CMOS, up to Full HD; 30× optical zoom (up to 360× with digital)"], ["Thermal camera", "Uncooled LWIR, 640 × 512 / 12 µm"], ["Laser rangefinder", "50–8,000 m, accuracy ±1 m"], ["Day channel, human", "Detection 9,000 m / recognition 4,900 m / identification 3,100 m"], ["Thermal channel, human", "Detection 3,500 m / recognition 1,200 m / identification 600 m"]]},
+{id:"wse-24",g:"sens",n:"WSE-24",k:"Vehicle intercom and communication system",
+ img:[["wse-24","360°"]],vid:"wse-24-360",
+ d:"Crew intercom and switching system made in Kazakhstan. Connects subscriber units, radio stations and headsets over TCP/IP and Ethernet.",
+ kf:[["IP", "voice · PoE power"], ["VHF/HF", "radio integration"], ["0.3–3.4 kHz", "audio band"]],
+ s:[["Voice transmission", "Over IP (TCP/IP), PoE power"], ["Audio input/output band", "0.3–3.4 kHz"], ["Radio communication", "Simplex, via VHF/HF radios"], ["Radio net merging", "Multiple radio nets into a single headset or handset"], ["Relay", "Relay pairs from connected radios"], ["Control and calls", "From a remote field telephone; group and individual service calls"]]},
+{id:"alan-2",g:"veh",n:"ALAN-2 MRAP",k:"Armoured wheeled vehicle",
+ img:[["alan-2","Video"]],vid:"alan-2-loop",
+ d:"Multi-purpose 4×4 armoured vehicle by KPE, configurable as an armoured personnel carrier, ambulance or reconnaissance vehicle.",
+ kf:[["2 + 6", "personnel · 8 seats"], ["2500 kg", "payload"], ["Level 3", "STANAG 4569 ballistic"]],
+ s:[["Crew", "2 + 6 (8 seats)"], ["Payload", "2,500 kg"], ["Ballistic protection", "STANAG 4569 Level 3"], ["Weight", "14,500 kg"], ["Dimensions", "6,500 × 2,600 × 2,800 mm"], ["Armament", "Carrier for the SUNQAR remote weapon station"]]},
+{id:"qaraqurt-25",g:"uav",n:"QARAQURT-25",k:"Mini multirotor UAS",
+ img:[["qaraqurt-25-360","360°"]],vid:"qaraqurt-25-360",
+ d:"Quadcopter for reconnaissance, aerial surveillance and monitoring. Can also carry a communications relay and other payloads.",
+ kf:[["3 kg", "payload"], ["45 min", "endurance"], ["15 km", "range"]],
+ s:[["Maximum take-off weight (with maximum payload)", "At least 14 kg"], ["Maximum payload", "At least 3 kg"], ["Maximum flight endurance (without payload)", "At least 45 min"], ["Maximum altitude", "At least 1,000 m"], ["Maximum flight (control) range", "At least 15 km"], ["Operating speed", "70–80 km/h"]]},
+{id:"kahar",g:"uav",n:"KAHAR",k:"Reconnaissance UAS",
+ img:[["kahar-360","360°"]],vid:"kahar-360",
+ d:"Electric fixed-wing UAS for aerial reconnaissance and surveillance, with day and thermal/IR cameras. Catapult launched; lands by parachute or on its fuselage.",
+ kf:[["150 min", "endurance"], ["40 km", "control radius"], ["4 km", "detection (day camera)"]],
+ s:[["Take-off weight", "Up to 16 kg"], ["Maximum flight endurance", "Up to 150 min"], ["Control radius", "Up to 40 km"], ["Operating altitude", "100–1,000 m (maximum up to 2,000 m)"], ["Detection / identification (day camera)", "At least 4,000 / 1,500 m"], ["Launch and recovery", "Catapult launch; parachute or conventional landing"]]},
+{id:"tynshy",g:"uav",n:"TYNSHY",k:"Tactical UAS",
+ img:[["tynshy","360°"]],vid:"tynshy-360",ar:"16/9",
+ d:"Fixed-wing UAS for long-duration aerial reconnaissance, surveillance and monitoring.",
+ kf:[["80 km", "flight range"], ["120 min", "endurance"], ["140 km/h", "max speed"]],
+ s:[["Take-off weight", "Not more than 5.5 kg"], ["Maximum flight endurance", "At least 120 min"], ["Maximum flight range", "At least 80 km"], ["Control radius", "At least 20 km"], ["Maximum speed", "At least 140 km/h"], ["Maximum altitude", "At least 4,000 m"]]},
+{id:"ine",g:"uav",n:"INE",k:"Interceptor drone",
+ img:[["ine","360°"]],vid:"ine-360",
+ d:"Short-range interceptor drone for intercepting and destroying small unmanned aircraft. Cued by a radar or an electro-optical system and launched from a launcher.",
+ kf:[["280 km/h", "interception speed"], ["5 km", "flight range"], ["2.5 kg", "take-off weight"]],
+ s:[["Take-off weight", "2.5 kg"], ["Payload", "0.5 kg"], ["Interception speed", "280 km/h"], ["Maximum altitude", "3,000 m"], ["Flight range", "5 km (datalink range 10 km)"], ["Launch method", "From a launcher"]]},
+{id:"shege",g:"uav",n:"SHEGE",k:"Counter-UAS interceptor",
+ img:[["shege","360°"]],vid:"shege-360",ar:"16/9",
+ d:"Fixed-wing interceptor for intercepting and destroying unmanned aerial targets.",
+ kf:[["3000 m", "max altitude"], ["20–25 s", "climb to 1000 m"], ["15 min", "endurance"]],
+ s:[["Wingspan", "750 mm"], ["Payload", "Up to 500 g"], ["Rate of climb", "1,000 m in 20–25 s"], ["Maximum altitude", "3,000 m"], ["Flight endurance", "Up to 15 min"], ["Launch method", "From a launcher"]]},
+{id:"jartas",g:"uav",n:"JARTAS-2",k:"Tactical loitering munition",
+ img:[["jartas-loop","360°"]],vid:"jartas-loop",ar:"16/9",
+ d:"Tactical loitering munition for finding, observing and precisely striking targets. Launched from its transport container.",
+ kf:[["70 km", "strike range"], ["35 min", "endurance"], ["1 m", "accuracy (CEP)"]],
+ s:[["Maximum flight (strike) range", "Up to 70 km"], ["Maximum flight endurance", "Up to 35 min"], ["Maximum take-off weight", "Up to 30 kg"], ["Maximum payload", "Up to 6 kg"], ["Speed", "Max up to 150 km/h, cruising 100–120 km/h"], ["Accuracy (CEP)", "Up to 1 m"]]},
+{id:"balga",g:"uav",n:"BALGA-2",k:"Operational loitering munition",
+ img:[["balga","360°"]],vid:"balga-360",ar:"16/9",
+ d:"Operational-level loitering munition for long-range strikes, shown on the stand as a full-size mock-up.",
+ kf:[["1000 km", "strike range"], ["720 min", "endurance"], ["50 kg", "payload"]],
+ s:[["Maximum flight (strike) range", "Up to 1,000 km"], ["Maximum flight endurance", "720 min"], ["Operating altitude", "100–4,000 m"], ["Maximum take-off weight", "Up to 200 kg"], ["Maximum payload", "Up to 50 kg"], ["Speed", "Max up to 220 km/h, cruising 180–200 km/h"]]},
+{id:"turbojet",g:"uav",n:"Turbojet engines",k:"Engines for the BALGA UAS",
+ img:[["turbojet-360","360°"]],vid:"turbojet-360",
+ d:"Two turbojet engines for the BALGA unmanned aircraft system.",
+ kf:[["2","engines"],["≈ 8 kg","engine 1"],["≈ 6 kg","engine 2"]],
+ s:[["Engine 1 — dimensions","53 × 30 × 25 cm"],["Engine 1 — weight","≈ 8 kg"],["Engine 2 — dimensions","45 × 22 × 20 cm"],["Engine 2 — weight","≈ 6 kg"]]},
+{id:"ammunition",g:"ammo",n:"Mortar and artillery rounds",k:"60–155 mm ammunition · ASPAN",
+ img:[["ammunition","To scale"]],
+ d:"Mock-ups of mortar, artillery and tank rounds from 60 mm to 155 mm, displayed at the reception desk — including NATO-standard 155 mm M107 and M795.",
+ kf:[["60–155","mm calibres"],["NATO","and legacy standards"],["2027","ASPAN-1 start"]],
+ s:[["60 mm","Mortar round for the Comando mortar · 25 cm"],["82 mm","Mortar round for the BM-37, 2B14 mortars · 34 cm"],["120 mm","Mortar round for the PM-120, 2B11 mortars · 77 cm"],["122 mm","HE-FRAG artillery round for the D-30 howitzer · 56 cm"],["125 mm","HE-FRAG tank round for the 2A46TM (D-81T) gun · 67 cm"],["152 mm","HE-FRAG artillery round for the 2A65 Msta-B howitzer · 71 cm"],["155 mm M107","HE-FRAG artillery round · 72 cm"],["155 mm M795","HE-FRAG artillery round · 90 cm"]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])).replace(/(\d) (\d{3})/g,'$1\u00a0$2').replace(/ (m|km|kg|cm|mm|min|s|h|rds|°C)\b/g,'\u00a0$1');
+const gal=(p,eager)=>`<div class="gal"><div class="shot"${p.ar?` style="aspect-ratio:${p.ar}"`:""}>${p.vid?`<video class="loop" src="img/${p.vid}.mp4" poster="img/${p.vid}.jpg" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" preload="auto" aria-label="${esc(p.n)} rotating 360°" tabindex="-1"></video>`:`<img src="img/${p.img[0][0]}.jpg" alt="${esc(p.n)} — ${esc(p.img[0][1])}" ${eager?'':'loading="lazy"'} width="1600" height="1200">`}</div>${
+ p.img.length>1?`<div class="thumbs" role="group" aria-label="${esc(p.n)} photos">${p.img.map((m,i)=>`<button type="button" data-src="img/${m[0]}.jpg" data-cap="${esc(m[1])}" aria-pressed="${i===0}" aria-label="${esc(m[1])}"><img src="img/${m[0]}.jpg" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>`;
+const kfHtml=f=>{const v=String(f[0]),m=v.match(/^(.*\d[°%]?)\s+([A-Za-zА-Яа-я].*)$/);
+ const num=(m?m[1]:v),unit=m?m[2]:'';const isTxt=!/\d/.test(v);
+ const nh=esc(num).replace(/°/g,'<span class="deg">°</span>');
+ return `<div class="kf"><b class="${isTxt?'txt':''}"><span class="n">${nh}</span>${unit?`<span class="u">${esc(unit)}</span>`:''}</b><span>${esc(f[1])}</span></div>`;};
+const info=(p,h,link)=>`<div class="info"><div class="kind">${esc(p.k)}</div><${h}>${esc(p.n)}</${h}><div class="by">by ${esc(coOf(p.g).name)}</div><p>${esc(p.d)}</p>
+ <div class="kfs">${p.kf.map(kfHtml).join('')}</div>
+ <table class="spec"><caption>Specifications</caption>${p.s.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>
+ ${link?`<a class="more" href="#p-${p.id}">Product page</a>`:''}</div>`;
+let num=0;const szso=document.getElementById('site-protection');
+const logoBox=c=>c.logo?`<img src="${c.logo}" alt="${esc(c.short)}" style="--lh:${c.lh||1}">`:`<div class="wm">${esc(c.wm)}<small>${esc(c.wmSub)}</small></div>`;
+document.getElementById('coStrip').innerHTML=C.map(c=>`<a class="coLogo" href="#co-${c.id}" aria-label="${esc(c.name)}">${logoBox(c)}</a>`).join('');
+const prodEl=document.getElementById('products');
+prodEl.innerHTML=C.map(c=>`<section class="co" id="co-${c.id}" aria-label="${esc(c.name)}">
+ <div class="coHead"><div class="wrap">
+  <div class="coLogo">${logoBox(c)}</div>
+  <div><p class="tag2">${esc(c.tag)}</p><h2>${esc(c.name)}</h2><p>${esc(c.d)}</p>
+  <div class="cats">${c.cats.map(g=>`<a href="#cat-${g}">${esc(G.find(x=>x[0]===g)[1])}</a>`).join('')}${c.szso?'<a href="#site-protection">Strategic site protection</a>':''}</div></div>
+ </div></div>
+ <div class="wrap">${c.cats.map(g=>{num++;return `<div class="gHead" id="cat-${g}"><span class="n" aria-hidden="true">${String(num).padStart(2,'0')}</span><h2>${esc(G.find(x=>x[0]===g)[1])}</h2></div>${
+   P.filter(p=>p.g===g).map(p=>`<article class="prod" id="${p.id}">${gal(p)}${info(p,'h3',1)}</article>`).join('')}`}).join('')}</div>
+ <div class="coTail"></div>
+</section>`).join('');
+document.querySelector('#co-wse .coTail').appendChild(szso);
+const chips=document.getElementById('chips');
+chips.innerHTML=C.map(c=>`<a class="chip co-chip" href="#co-${c.id}" data-id="co-${c.id}">${esc(c.short)}</a>`+P.filter(p=>c.cats.includes(p.g)).map(p=>`<a class="chip" href="#${p.id}" data-id="${p.id}">${esc(p.n)}</a>`).join('')+(c.szso?'<a class="chip" href="#site-protection" data-id="site-protection" style="border-color:var(--blue);color:var(--blue)">Site protection</a>':'')).join('');
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.thumbs button');if(!b)return;
+  const g=b.closest('.gal'),img=g.querySelector('.shot img');
+  img.src=b.dataset.src;img.alt=img.alt.split(' — ')[0]+' — '+b.dataset.cap;
+  g.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+});
+const pb=document.getElementById('pageBody');
+function showPage(p){
+  const i=P.indexOf(p),pr=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
+  pb.innerHTML=`<div class="pTop"><a class="btn" href="#${p.id}">← All products</a><span class="kind" style="color:var(--mute)">${esc(coOf(p.g).short)} · ${esc(G.find(g=>g[0]===p.g)[1])}</span></div>
+  <div class="prod">${gal(p,1)}${info(p,'h1',0)}</div>
+  <div class="pNav"><a class="btn" href="#p-${pr.id}">← ${esc(pr.n)}</a><a class="btn" href="#p-${nx.id}">${esc(nx.n)} →</a></div>`;
+  document.body.classList.add('pv');document.title=p.n+' · Barys Dynamics · IDEX 2027';
+  window.scrollTo(0,document.getElementById('page').offsetTop);
+}
+let hitT;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let animId=0;
+function glide(el){
+  const y0=scrollY,y1=Math.max(0,el.getBoundingClientRect().top+scrollY-(document.querySelector('.rail')?.offsetHeight||0)+1);
+  const d=y1-y0;if(RM||Math.abs(d)<4){scrollTo(0,y1);return;}
+  const dur=Math.min(700,Math.max(380,Math.abs(d)*0.12)),t0=performance.now(),id=++animId;
+  const ease=t=>1-Math.pow(1-t,4);
+  const step=now=>{if(id!==animId)return;const t=Math.min(1,(now-t0)/dur);scrollTo(0,y0+d*ease(t));if(t<1)requestAnimationFrame(step);};
+  requestAnimationFrame(step);
+}
+['wheel','touchstart','keydown'].forEach(ev=>addEventListener(ev,()=>{animId++;},{passive:true}));
+function mark(h,el){
+  if(el.classList.contains('prod')){el.classList.add('hit');clearTimeout(hitT);hitT=setTimeout(()=>el.classList.remove('hit'),2500);}
+  chips.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.id===h));
+  const c=chips.querySelector(`[data-id="${h}"]`);if(c)chips.scrollTo({left:c.offsetLeft-24,behavior:RM?'auto':'smooth'});
+}
+function route(smooth){
+  const h=decodeURIComponent(location.hash.slice(1));
+  const pp=h.startsWith('p-')&&P.find(p=>p.id===h.slice(2));
+  if(pp){showPage(pp);return;}
+  const wasPage=document.body.classList.contains('pv');
+  document.body.classList.remove('pv');document.title='Barys Dynamics · IDEX 2027';
+  const el=h&&document.getElementById(h);
+  if(el){requestAnimationFrame(()=>{if(smooth&&!wasPage)glide(el);else el.scrollIntoView({block:'start'});});mark(h,el);}
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.button)return;
+  const h=decodeURIComponent(a.getAttribute('href').slice(1));
+  if(!h||h.startsWith('p-')||document.body.classList.contains('pv'))return;
+  const el=document.getElementById(h);if(!el)return;
+  e.preventDefault();history.pushState(null,'','#'+h);glide(el);mark(h,el);setTimeout(kick,50);
+});
+const kick=()=>document.querySelectorAll('video.loop').forEach(v=>{v.muted=true;if(v.paused){const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{});}});
+addEventListener('hashchange',()=>setTimeout(kick,50));document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick();});addEventListener('touchstart',kick,{once:true,passive:true});
+document.addEventListener('pause',e=>{if(e.target.matches&&e.target.matches('video.loop'))setTimeout(kick,0);},true);
+addEventListener('hashchange',()=>route(true));route();kick();
+{const v=document.getElementById('filmV'),b=document.getElementById('filmSnd');let userPaused=false,auto=false;
+ if(v&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+   if(en.isIntersecting&&en.intersectionRatio>=0.5){if(v.paused&&!userPaused&&!v.ended){auto=true;const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{});}}
+   else if(!v.paused){auto=true;v.pause();}
+  }),{threshold:[0,0.5]});
+  io.observe(v);
+  v.addEventListener('play',()=>{if(!auto)userPaused=false;auto=false;b.hidden=!v.muted;});
+  v.addEventListener('pause',()=>{if(!auto)userPaused=true;auto=false;});
+  v.addEventListener('volumechange',()=>{b.hidden=!v.muted||v.paused;});
+  v.addEventListener('ended',()=>{b.hidden=true;});
+  b.addEventListener('click',()=>{v.muted=false;v.volume=1;b.hidden=true;if(v.paused){v.play().catch(()=>{});}});
+ }}
+addEventListener('load',()=>{if(location.hash&&!location.hash.startsWith('#p-'))route(false);});
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied';}catch(e){b.textContent='Select';}
+  setTimeout(()=>b.textContent='Copy',1600);
+}));
+}
+</script>
+</body>
+</html>
