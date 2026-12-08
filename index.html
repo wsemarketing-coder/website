@@ -65,6 +65,8 @@ img{display:block;max-width:100%}
 .rail{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:11px max(5vw,16px);max-width:1280px;margin:0 auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+@media(hover:hover) and (pointer:fine){.chips{cursor:grab}.chips.drag{cursor:grabbing;scroll-behavior:auto}.chips.drag .chip{pointer-events:none}}
+.chips .chip{-webkit-user-drag:none;user-select:none}
 .chip{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);font:500 14px Jost,sans-serif;letter-spacing:.03em;text-decoration:none;white-space:nowrap;background:#fff}
 .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
 
@@ -470,7 +472,20 @@ document.addEventListener('click',e=>{
   g.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 });
 const pb=document.getElementById('pageBody');
+let curPage=null,pageTok=0;
 function showPage(p){
+  const prev=curPage;curPage=p;
+  const wasPv=document.body.classList.contains('pv');
+  let dir=0;
+  if(prev&&wasPv&&prev!==p){const j=P.indexOf(prev);if(P[(j+1)%P.length]===p)dir=1;else if(P[(j-1+P.length)%P.length]===p)dir=-1;else dir=P.indexOf(p)>j?1:-1;}
+  if(!dir||RM||!pb.animate){renderPage(p);return;}
+  const tok=++pageTok,D=Math.min(90,innerWidth*.12);
+  const out=pb.animate([{transform:'translateX(0)',opacity:1},{transform:`translateX(${-dir*D}px)`,opacity:0}],{duration:200,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'});
+  out.onfinish=()=>{if(tok!==pageTok)return;renderPage(p);out.cancel();
+    pb.animate([{transform:`translateX(${dir*D}px)`,opacity:0},{transform:'translateX(0)',opacity:1}],{duration:360,easing:'cubic-bezier(.2,.8,.2,1)'});
+    setTimeout(kick,30);};
+}
+function renderPage(p){
   const i=P.indexOf(p),pr=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
   pb.innerHTML=`<div class="pTop"><a class="btn" href="#${p.id}">← All products</a><span class="kind" style="color:var(--mute)">${esc(coOf(p.g).short)} · ${esc(G.find(g=>g[0]===p.g)[1])}</span></div>
   <div class="prod">${gal(p,1)}${info(p,'h1',0)}</div>
@@ -499,7 +514,7 @@ function route(smooth){
   const h=decodeURIComponent(location.hash.slice(1));
   const pp=h.startsWith('p-')&&P.find(p=>p.id===h.slice(2));
   if(pp){showPage(pp);return;}
-  const wasPage=document.body.classList.contains('pv');
+  const wasPage=document.body.classList.contains('pv');curPage=null;
   document.body.classList.remove('pv');document.title='Barys Dynamics · IDEX 2027';
   const el=h&&document.getElementById(h);
   if(el){requestAnimationFrame(()=>{if(smooth&&!wasPage)glide(el);else el.scrollIntoView({block:'start'});});mark(h,el);}
@@ -514,6 +529,20 @@ document.addEventListener('click',e=>{
 const kick=()=>document.querySelectorAll('video.loop').forEach(v=>{v.muted=true;if(v.paused){const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{});}});
 addEventListener('hashchange',()=>setTimeout(kick,50));document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick();});addEventListener('touchstart',kick,{once:true,passive:true});
 document.addEventListener('pause',e=>{if(e.target.matches&&e.target.matches('video.loop'))setTimeout(kick,0);},true);
+{/* mouse drag for the product rail */
+ let down=false,moved=false,x0=0,s0=0,lx=0,lt=0,v=0,raf=0;
+ const stop=()=>{cancelAnimationFrame(raf);raf=0;};
+ chips.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;stop();down=true;moved=false;x0=lx=e.clientX;s0=chips.scrollLeft;lt=performance.now();v=0;});
+ addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-x0;
+  if(!moved&&Math.abs(dx)>5){moved=true;chips.classList.add('drag');}
+  if(moved){chips.scrollLeft=s0-dx;const now=performance.now(),dt=Math.max(1,now-lt);v=0.8*((lx-e.clientX)/dt)+0.2*v;lx=e.clientX;lt=now;e.preventDefault();}});
+ const up=()=>{if(!down)return;down=false;
+  if(moved){setTimeout(()=>chips.classList.remove('drag'),0);
+   if(!RM){let vel=v*16;const glideR=()=>{chips.scrollLeft+=vel;vel*=0.94;if(Math.abs(vel)>0.4)raf=requestAnimationFrame(glideR);else raf=0;};raf=requestAnimationFrame(glideR);}}};
+ addEventListener('pointerup',up);addEventListener('pointercancel',up);
+ chips.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+ chips.addEventListener('dragstart',e=>e.preventDefault());
+}
 addEventListener('hashchange',()=>route(true));route();kick();
 {const v=document.getElementById('filmV'),b=document.getElementById('filmSnd');let userPaused=false,auto=false;
  if(v&&'IntersectionObserver' in window){
