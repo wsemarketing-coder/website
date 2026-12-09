@@ -39,8 +39,7 @@ img{display:block;max-width:100%}
 .brand img{height:44px;width:auto}
 .brand span{font-size:13px;line-height:1.25;color:#cdd8f5;border-left:1px solid rgba(255,255,255,.3);padding-left:14px;letter-spacing:.04em;text-transform:uppercase}
 .kz{display:flex;align-items:center;gap:10px;font-size:14px;color:#cdd8f5}
-.flag{width:34px;height:17px;border-radius:2px;background:#00afca;display:inline-grid;place-items:center}
-.flag i{width:8px;height:8px;border-radius:50%;background:#fec50c;box-shadow:0 0 0 2px rgba(254,197,12,.35)}
+.flag{width:34px;height:17px;border-radius:2px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 .hGrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(56px,10vw,150px) 0 clamp(36px,5vw,64px)}
 .ev{display:inline-flex;align-items:center;gap:10px;font:400 13px/1 Michroma,sans-serif;letter-spacing:.12em;color:var(--cyan);margin:0 0 18px}
 .ev::before{content:"";width:36px;height:2px;background:var(--cyan)}
@@ -256,7 +255,7 @@ footer img{height:24px;width:auto}
   <div class="wrap">
     <div class="top">
       <a class="brand" href="#" aria-label="Barys Dynamics"><img src="img/barys-logo-white.png" alt="Barys Dynamics" width="96" height="82" class="bd"><span>Defence holding<br>Republic of Kazakhstan</span></a>
-      <div class="kz"><span class="flag" aria-hidden="true"><i></i></span>Kazakhstan</div>
+      <div class="kz"><img class="flag" src="img/kz-flag.png" alt="" width="34" height="17">Kazakhstan</div>
     </div>
     <div class="hGrid">
       <div>
