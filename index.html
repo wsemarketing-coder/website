@@ -76,7 +76,7 @@ img{display:block;max-width:100%}
 .hero .orb,.hero .intro{position:absolute;left:72%;top:50%;width:min(40vw,560px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
 .hero .intro{--iw:min(40vw,560px);width:var(--iw);transform:none;margin:calc(var(--iw) / -2) 0 0 calc(var(--iw) / -2);z-index:auto}
 html.bdint .hero .brand .bd{opacity:0}
-.hero .stand{transition:opacity .8s ease,transform .8s ease}
+.hero .stand,.hero .hGrid>div:first-child{transition:opacity .8s ease,transform .8s ease}
 html.bdint .hero .stand{opacity:0;transform:translateY(16px)}
 .hero>.wrap{position:relative;z-index:1}
 .hero .orb .r{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(79,195,247,.22)}
@@ -312,7 +312,7 @@ footer img{height:24px;width:auto}
  .hGrid,.cGrid,.prod,#page .prod{grid-template-columns:minmax(0,1fr)}
  .gal{position:relative;top:0}
  .facts .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.facts .coLogo{min-width:0;min-height:72px;padding:6px 4px}.facts .coLogo img{height:calc(36px * var(--lh,1))}.facts .coLogo .wm{font-size:18px}.facts .coLogo .wm small{font-size:8px;letter-spacing:.04em}
- .hero .orb{left:50%;top:32%;width:110vw;opacity:.4}.hero .intro{left:50%;top:calc(100% - 150px);--iw:80vw}
+ .hero .orb{left:50%;top:calc(70px + 45vw);width:90vw}.hero .intro{left:50%;top:calc(70px + 30vw);--iw:78vw}.hero .hGrid{padding-top:62vw}.hero .caps{top:58%}
  .hero::before{background:linear-gradient(0deg,rgba(7,19,58,.96) 0%,rgba(7,19,58,.8) 55%,rgba(7,19,58,.35) 100%)}
 }
 @media(max-width:600px){
@@ -700,7 +700,7 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
 <script>
 (()=>{const H=document.querySelector('.hero');if(!H)return;
 const q=x=>H.querySelector(x),lg=q('.intro .lg'),lp=q('.intro .lp'),wm=q('.intro .wm'),sh=q('.intro .shock'),bd=q('.brand .bd'),
-v=q('.lv'),st=q('.stand'),cv=v,svg=q('.wmap'),zg=q('.zg'),land=q('.land'),kz=q('.kzp'),ast=q('.ast'),caps=[...H.querySelectorAll('.caps span')];
+v=q('.lv'),st=q('.stand'),tx=q('.hGrid>div'),cv=v,svg=q('.wmap'),zg=q('.zg'),land=q('.land'),kz=q('.kzp'),ast=q('.ast'),caps=[...H.querySelectorAll('.caps span')];
 const Z0='translate(500px,260px) scale(1) translate(-500px,-260px)',Z1='translate(500px,260px) scale(8.58) translate(-657.68px,-111.84px)';
 const A=(e,k,o)=>e.animate(k,Object.assign({fill:'both'},o)),T=(f,ms)=>setTimeout(f,ms);
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){H.classList.add('noanim');zg.style.transform=Z1;land.style.fillOpacity=.12;return;}
@@ -720,6 +720,7 @@ function rest(){
   A(lg,[{transform:'none'},{transform:`translate(${dx}px,${dy}px) scale(${s})`}],{duration:1300,easing:'cubic-bezier(.65,0,.35,1)'}).finished.then(()=>{bd.style.opacity=1;lg.style.visibility='hidden';});}
  else A(lg,[{opacity:1},{opacity:0}],{duration:600});
  T(()=>A(svg,[{opacity:0},{opacity:1}],{duration:800}),1000);
+ if(tx&&getComputedStyle(tx).opacity==='0')T(()=>A(tx,[{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:900,easing:'cubic-bezier(.2,.7,.3,1)'}),800);
  if(st)T(()=>A(st,[{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:900,easing:'cubic-bezier(.2,.7,.3,1)'}),1100);
  T(()=>{A(zg,[{transform:Z0},{transform:Z1}],{duration:2800,easing:'cubic-bezier(.6,0,.2,1)'});A(land,[{fillOpacity:.35},{fillOpacity:.1}],{duration:2800});},1800);
  T(()=>{A(kz,[{fillOpacity:.12},{fillOpacity:.3}],{duration:900});A(ast,[{opacity:0},{opacity:1}],{duration:600});},4600);
