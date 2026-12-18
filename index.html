@@ -76,6 +76,7 @@ img{display:block;max-width:100%}
 .hero .orb,.hero .intro{position:absolute;left:72%;top:50%;width:min(40vw,560px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
 .hero .intro{--iw:min(40vw,560px);width:var(--iw);transform:none;margin:calc(var(--iw) / -2) 0 0 calc(var(--iw) / -2);z-index:auto}
 html.bdint .hero .brand .bd{opacity:0}
+.pTop .homeLink{display:inline-flex;align-items:center;flex:none;margin-right:6px}.pTop .homeLink+.btn{margin-right:auto}.pTop .homeLink img{height:44px;width:auto;display:block}
 .hero .stand,.hero .hGrid>div:first-child{transition:opacity .8s ease,transform .8s ease}
 html.bdint .hero .stand{opacity:0;transform:translateY(16px)}
 .hero>.wrap{position:relative;z-index:1}
@@ -588,7 +589,7 @@ function showPage(p){
 }
 function renderPage(p){
   const i=P.indexOf(p),pr=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
-  pb.innerHTML=`<div class="pTop"><a class="btn" href="#${p.id}">${U('all')}</a>${langSw()}<span class="kind" style="color:var(--mute)">${esc(coOf(p.g).short)} · ${esc(G.find(g=>g[0]===p.g)[1])}</span></div>
+  pb.innerHTML=`<div class="pTop"><a class="homeLink" href="#" aria-label="Barys Dynamics"><img src="img/barys-logo-blue.png" alt="Barys Dynamics" width="700" height="599"></a><a class="btn" href="#${p.id}">${U('all')}</a>${langSw()}<span class="kind" style="color:var(--mute)">${esc(coOf(p.g).short)} · ${esc(G.find(g=>g[0]===p.g)[1])}</span></div>
   <div class="prod">${gal(p,1)}${info(p,'h1',0)}</div>
   <div class="pNav"><a class="btn" href="#p-${pr.id}">← ${esc(pr.n)}</a><a class="btn" href="#p-${nx.id}">${esc(nx.n)} →</a></div>`;
   document.body.classList.add('pv');document.title=p.n+' · Barys Dynamics · IDEX 2027';
@@ -621,6 +622,8 @@ function route(smooth){
   if(el){requestAnimationFrame(()=>{if(smooth&&!wasPage)glide(el);else el.scrollIntoView({block:'start'});});mark(h,el);}
 }
 document.addEventListener('click',e=>{
+  const hl=e.target.closest('a.brand,a.homeLink');
+  if(hl&&!e.metaKey&&!e.ctrlKey&&!e.button){e.preventDefault();if(location.hash)history.pushState(null,'',location.pathname+location.search);route(false);window.scrollTo({top:0,behavior:'smooth'});return;}
   const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.button)return;
   const h=decodeURIComponent(a.getAttribute('href').slice(1));
   if(!h||h.startsWith('p-')||document.body.classList.contains('pv'))return;
